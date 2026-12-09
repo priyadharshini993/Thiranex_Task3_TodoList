@@ -1,5 +1,11 @@
 # To-Do List Web Application
 
+## Live Demo
+
+Visit the website here:
+
+https://priyadharshini993.github.io/Thiranex_Task3_TodoList/
+
 ## About the Project
 A simple and user-friendly To-Do List Web Application developed using HTML, CSS, and JavaScript.
 
